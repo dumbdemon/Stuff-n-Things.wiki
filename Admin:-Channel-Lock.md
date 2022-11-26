@@ -10,6 +10,9 @@
 # Description
 Lock or unlock a channel for everyone or from a specific role to see.
 
+# Important Notes
+*None.*
+
 # Parameters
 `<>` — Required<br>
 `[]` — Optional
