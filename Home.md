@@ -1,4 +1,5 @@
 # Welcome to the Stuff-n-Things Commands wiki!
+This is a work in progress. Not all commands are here.
 
 ## Admin Commands
 * [/channel-lock](https://github.com/dumbdemon/Stuff-n-Things/wiki/Admin:-Channel-Lock)
