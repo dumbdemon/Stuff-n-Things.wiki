@@ -18,11 +18,14 @@ Lock or unlock a channel for everyone or from a specific role to see.
 `[]` — Optional
 ## Subcommands
 ### `lock`
+Lock a channel.
 * `[channel]` — The channel other than the channel the command was called on.
 * `[role]` — The role to lock; otherwise it locks `@everyone`.
 ### `unlock`
+Unlock a channel.
 * `[channel]` — The channel other than the channel the command was called on.
 * `[role]` — The role to unlock; otherwise it unlocks `@everyone`.
 ### `reset`
+Reset a role's permission to the inherent `/` state.
 * `[channel]` — The channel other than the channel the command was called on.
 * `<role>` — The role to reset.
