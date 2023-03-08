@@ -1,3 +1,4 @@
+# Stuff'N'Things Commands
 * Admin Commands
   * [/channel-lock](./Admin-Channel-Lock)
   * [/check-perms](./Admin-Check-Perms)
