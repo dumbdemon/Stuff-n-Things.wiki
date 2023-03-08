@@ -45,6 +45,8 @@ See what is currently set.
 
 #### `joke-flags set-flags`
 
+Change what king of jokes are permitted for `/jokes`. Although all are optional, **at least one must be set**.
+
 * `[religious]` — Allow/Deny religious jokes.
 * `[political]` — Allow/Deny political jokes.
 * `[racist]` — Allow/Deny racist jokes.
