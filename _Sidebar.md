@@ -1,3 +1,4 @@
+[![Stuff'n'Things]](./StuffnThingsLogo.png)
 # [Stuff'N'Things Commands](https://github.com/dumbdemon/Stuff-n-Things/wiki)
 * Admin Commands
   * [/channel-lock](./Admin-Channel-Lock)
