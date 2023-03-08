@@ -1,4 +1,4 @@
-# Stuff'N'Things Commands
+# [Stuff'N'Things Commands](https://github.com/dumbdemon/Stuff-n-Things/wiki)
 * Admin Commands
   * [/channel-lock](./Admin-Channel-Lock)
   * [/check-perms](./Admin-Check-Perms)
