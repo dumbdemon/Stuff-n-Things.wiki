@@ -54,5 +54,5 @@ This is a work in progress. Not all commands are here.
 
 ## Magic: the Gathering Commands
 
-* [/ner](./M:TG-Not-Enough-Rats)
-* [/mtg-standard](./M:TG-MtG-Standard)
+* [/ner](./MTG-Not-Enough-Rats)
+* [/mtg-standard](./MTG-MtG-Standard)
