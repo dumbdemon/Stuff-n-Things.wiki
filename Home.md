@@ -12,7 +12,7 @@ This is a work in progress. Not all commands are here.
 
 * [/add-to-watchlist](./Dev-Add-to-Watchlist)
 * [/bot-ban](./Dev-Bot-Ban)
-* [/get-invite](Dev/Get-Invite.md)
+* [/get-invite](./Dev-Get-Invite)
 * [/test](./Dev-Test)
 * [/tinyurl](./TinyURL)
 * [/user-info](./Dev-User-Info)
