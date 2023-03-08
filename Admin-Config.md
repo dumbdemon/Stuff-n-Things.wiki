@@ -1,4 +1,4 @@
-# File Reference
+## File Reference
 
 [ConfigCmd.java](https://github.com/dumbdemon/Stuff-n-Things/blob/master/src/main/java/com/terransky/stuffnthings/interactions/commands/slashCommands/admin/ConfigCmd.java)
 

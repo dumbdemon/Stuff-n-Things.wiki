@@ -1,10 +1,10 @@
-# Command
-
-`/channel-lock`
-
 ## File Reference
 
 [ChannelUnLock.java](https://github.com/dumbdemon/Stuff-n-Things/blob/master/src/main/java/com/terransky/stuffnthings/interactions/commands/slashCommands/admin/ChannelUnLock.java)
+
+## Command in Discord
+
+`/channel-lock`
 
 ## Module
 
