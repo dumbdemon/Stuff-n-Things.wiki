@@ -1,4 +1,4 @@
-[![Stuff'n'Things](https://raw.githubusercontent.com/wiki/dumbdemon/Stuff-n-Things/StuffnThingsLogo.png)](https://github.com/dumbdemon/Stuff-n-Things/wiki)
+[<img alt="Stuff&#39;n&#39;Things" height="150" src="https://raw.githubusercontent.com/wiki/dumbdemon/Stuff-n-Things/StuffnThingsLogo.png" width="150"/>](https://github.com/dumbdemon/Stuff-n-Things/wiki)
 * Admin Commands
   * [/channel-lock](./Admin-Channel-Lock)
   * [/check-perms](./Admin-Check-Perms)
